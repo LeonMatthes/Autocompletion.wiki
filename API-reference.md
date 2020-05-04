@@ -1,3 +1,7 @@
+## Public API functions
+* [`wantsAutocompletion`](#enablingdisabling-autocompletion)
+* [`guessTypeForName:`](#providing-custom-names-to-smalltalk-code)
+
 ## Enabling/Disabling Autocompletion
 To enable or disable Autocompletion for a given `PluggableTextMorphPlus`, just overwrite the `wantsAutocompletion` function in the Model that is provided to the `PluggableTextMorphPlus` and return a boolean accordingly.
 
