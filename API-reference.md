@@ -1,4 +1,4 @@
-## Enabling/Disabling Autocompletion for your model-based tool
+## Enabling/Disabling Autocompletion
 To enable or disable Autocompletion for a given `PluggableTextMorphPlus`, just overwrite the `wantsAutocompletion` function in the Model that is provided to the `PluggableTextMorphPlus` and return a boolean accordingly.
 
 Example:
@@ -30,3 +30,5 @@ guessTypeForName: aString
 	^ super guessTypeForName: aString
 ```
 As you can see, it accesses the variable bindings and returns the class of the name if it is found.
+And the result:
+![A picture showing the Autocompletion correctly guessing the class of a variable created in the Workspace](./pictures/API-reference-guessTypeForName.png)
