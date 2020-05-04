@@ -1,0 +1,1 @@
+For installation instructions, please see the [README](https://github.com/MrModder/Autocompletion).
